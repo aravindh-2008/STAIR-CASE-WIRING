@@ -1,5 +1,5 @@
 ## Reg no:212225080007
-## Name:Aravindh r
+## Name:Aravindh R
 
 # STAIR-CASE-WIRING
 
